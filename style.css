@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container img{
+   width: 500px;
+}
+
+
+.arrow {
+    height: 30px !important;
+    width: 30px   !important;
+}
